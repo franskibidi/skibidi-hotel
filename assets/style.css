@@ -1,0 +1,1073 @@
+:root {
+    --canvas: #fbf9f5;
+    --surface: #ffffff;
+    --surface-soft: #f5f0e7;
+    --surface-champagne: #f9efde;
+    --ink: #231d18;
+    --muted: #786f66;
+    --espresso: #1f1915;
+    --espresso-2: #2d241e;
+    --gold: #c9954c;
+    --gold-light: #e8c58e;
+    --gold-deep: #a97634;
+    --gold-grad: linear-gradient(135deg, #e7c288 0%, #c9954c 52%, #a87533 100%);
+    --gold-grad-hover: linear-gradient(135deg, #eccb97 0%, #d29f57 52%, #b5803b 100%);
+    --sage: #2f855a;
+    --sage-soft: #e6f4ec;
+    --clay: #c53030;
+    --clay-soft: #fdeaea;
+    --amber-soft: #fef3dc;
+    --border-light: #efe8dc;
+    --radius-card: 22px;
+    --radius-input: 14px;
+    --radius-pill: 999px;
+    --sidebar-width: 262px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--canvas);
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.text-champagne {
+    color: var(--gold-light) !important;
+}
+
+.eyebrow-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+}
+
+.eyebrow-line::before {
+    content: "";
+    width: 24px;
+    height: 1.5px;
+    background: var(--gold);
+    border-radius: 2px;
+}
+
+.eyebrow-label {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+/* =====================================================
+   LUXURY PILL BUTTONS & INPUTS
+===================================================== */
+.btn {
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+    transition: all 0.22s ease;
+}
+
+.btn-resort-gold,
+.btn-boutique-amber {
+    background: var(--gold-grad);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border-radius: var(--radius-pill);
+    padding: 0.62rem 1.45rem;
+    box-shadow: 0 8px 20px rgba(185, 134, 65, 0.28);
+}
+
+.btn-resort-gold:hover,
+.btn-resort-gold:focus,
+.btn-boutique-amber:hover {
+    background: var(--gold-grad-hover);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 12px 26px rgba(185, 134, 65, 0.38);
+}
+
+.btn-resort-dark,
+.btn-primary,
+.btn-boutique-primary {
+    background: var(--espresso);
+    border: 1px solid var(--espresso);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.84rem;
+    border-radius: var(--radius-pill);
+    padding: 0.58rem 1.35rem;
+}
+
+.btn-resort-dark:hover,
+.btn-primary:hover,
+.btn-boutique-primary:hover {
+    background: var(--espresso-2);
+    border-color: var(--espresso-2);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(31, 25, 21, 0.2);
+}
+
+.btn-outline-secondary {
+    border-color: var(--border-light);
+    color: var(--ink);
+    background: var(--surface);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--surface-soft);
+    border-color: #dcd1bf;
+    color: var(--ink);
+}
+
+.btn-outline-primary {
+    color: var(--ink);
+    border-color: var(--border-light);
+    background: var(--surface);
+}
+
+.btn-outline-primary:hover {
+    background: var(--espresso);
+    border-color: var(--espresso);
+    color: #fff;
+}
+
+.btn-sm.btn-resort-gold,
+.btn-sm.btn-boutique-amber,
+.btn-sm.btn-resort-dark,
+.btn-sm.btn-primary,
+.btn-sm.btn-boutique-primary {
+    padding: 0.34rem 0.88rem;
+    font-size: 0.78rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: var(--radius-input);
+    border: 1px solid var(--border-light);
+    background-color: #faf8f4;
+    color: var(--ink);
+    font-size: 0.9rem;
+    transition: all 0.18s ease;
+}
+
+.form-control {
+    padding: 0.56rem 0.95rem;
+}
+
+.form-select {
+    padding: 0.56rem 2.25rem 0.56rem 0.95rem;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-position: right 0.85rem center;
+    line-height: 1.45;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.form-select::picker-icon {
+    display: none;
+}
+
+.form-control-sm {
+    border-radius: 12px;
+    padding: 0.38rem 0.78rem;
+    font-size: 0.84rem;
+}
+
+.form-select-sm {
+    border-radius: 12px;
+    padding: 0.38rem 2rem 0.38rem 0.78rem;
+    font-size: 0.84rem;
+    background-position: right 0.7rem center;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #fff;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201, 149, 76, 0.16);
+}
+
+.alert {
+    border-radius: 18px;
+    border: none;
+}
+
+/* =====================================================
+   LUXURY FULL-BLEED HERO WITH ORGANIC WAVE DIVIDER
+===================================================== */
+.lux-hero {
+    position: relative;
+    min-height: 600px;
+    background: var(--espresso);
+    color: #fff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.lux-hero-slides {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.lux-hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.03);
+    transition: opacity 0.9s ease, transform 4s ease;
+}
+
+.lux-hero-slide.is-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.lux-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        105deg,
+        rgba(24, 18, 14, 0.84) 0%,
+        rgba(24, 18, 14, 0.52) 48%,
+        rgba(24, 18, 14, 0.25) 100%
+    );
+}
+
+.lux-hero-inner {
+    position: relative;
+    z-index: 3;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 1.4rem;
+    padding-bottom: 5.5rem;
+}
+
+/* Top Glass Navbar */
+.lux-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.lux-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: #fff;
+}
+
+.lux-brand-h {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+}
+
+.lux-brand-text {
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+}
+
+.lux-glass-nav {
+    background: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: var(--radius-pill);
+    padding: 0.3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.lux-glass-link {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.46rem 1.05rem;
+    border-radius: var(--radius-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.lux-glass-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+.lux-glass-link.is-active {
+    background: linear-gradient(135deg, rgba(169, 118, 52, 0.92), rgba(118, 80, 34, 0.92));
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.lux-icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lux-icon-circle:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #fff;
+}
+
+.lux-icon-circle--light {
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--espresso);
+}
+
+/* Left-Aligned Editorial Hero Copy */
+.lux-welcome-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: rgba(31, 25, 21, 0.62);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(232, 197, 142, 0.35);
+    color: var(--gold-light);
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 0.36rem 0.95rem;
+    border-radius: var(--radius-pill);
+}
+
+.lux-hero-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.4rem, 4.8vw, 3.85rem);
+    font-weight: 600;
+    line-height: 1.08;
+    color: #ffffff;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.lux-hero-heading em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--gold-light);
+    display: block;
+}
+
+/* Floating White Pill Booking Bar */
+.lux-booking-bar {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(14px);
+    border-radius: var(--radius-pill);
+    padding: 0.55rem 0.6rem 0.55rem 1.35rem;
+    box-shadow: 0 18px 46px rgba(15, 11, 8, 0.32);
+    color: var(--ink);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.lux-bar-field {
+    flex: 1 1 135px;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding-right: 0.75rem;
+    border-right: 1px solid var(--border-light);
+}
+
+.lux-bar-field:last-of-type {
+    border-right: none;
+}
+
+.lux-bar-field label {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.1;
+}
+
+.lux-bar-field input,
+.lux-bar-field select {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ink);
+    width: 100%;
+    outline: none;
+}
+
+.lux-wave-divider {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    z-index: 2;
+    line-height: 0;
+    pointer-events: none;
+}
+
+.lux-wave-divider svg {
+    width: 100%;
+    height: 92px;
+    display: block;
+}
+
+/* =====================================================
+   4-COLUMN LUXURY ROOM CARDS (Reference Style)
+===================================================== */
+.lux-room-card {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(35, 29, 24, 0.045);
+    transition: transform 0.26s ease, box-shadow 0.26s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.lux-room-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 42px rgba(35, 29, 24, 0.1);
+}
+
+.lux-room-media {
+    position: relative;
+    height: 195px;
+    overflow: hidden;
+    background: var(--surface-soft);
+}
+
+.lux-room-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.lux-room-card:hover .lux-room-media img {
+    transform: scale(1.06);
+}
+
+.lux-room-media::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 62px;
+    background: linear-gradient(to top, rgba(24, 18, 14, 0.7), transparent);
+    pointer-events: none;
+}
+
+.lux-tag-pill {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.26rem 0.72rem;
+    border-radius: var(--radius-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.lux-tag-pill--gold {
+    background: var(--gold-grad);
+    color: #fff;
+}
+
+.lux-tag-pill--promo {
+    background: #d9483b;
+    color: #fff;
+}
+
+.lux-fav-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(31, 25, 21, 0.35);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lux-fav-btn.is-liked,
+.lux-fav-btn:hover {
+    background: #fff;
+    color: #d9483b;
+    border-color: #fff;
+}
+
+.lux-room-status-float {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    z-index: 2;
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.lux-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.lux-dot--green { background: #38b26b; }
+.lux-dot--red { background: #e5484d; }
+.lux-dot--amber { background: #e6a23c; }
+
+.lux-room-body {
+    padding: 1rem 1.1rem 1.05rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.lux-room-arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border-light);
+    background: var(--surface);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.lux-room-card:hover .lux-room-arrow {
+    background: var(--gold-grad);
+    border-color: transparent;
+    color: #fff;
+}
+
+/* =====================================================
+   BOTTOM BENTO STRIP (Dark Reserve Card + Status Strip + Help)
+===================================================== */
+.lux-dark-bento {
+    background: linear-gradient(135deg, #221b16 0%, #372a1e 65%, #5c4327 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 1.35rem 1.5rem;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.lux-dark-bento::after {
+    content: "";
+    position: absolute;
+    right: -30px;
+    bottom: -30px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232, 197, 142, 0.28), transparent 70%);
+    pointer-events: none;
+}
+
+.lux-status-board {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    padding: 1rem;
+    box-shadow: 0 8px 24px rgba(35, 29, 24, 0.04);
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.lux-mini-room {
+    background: #fcfaf7;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    transition: all 0.18s ease;
+}
+
+.lux-mini-room:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(35, 29, 24, 0.06);
+}
+
+.lux-mini-room.is-maintenance {
+    background: #fef8eb;
+    border-color: #f3dfb7;
+}
+
+.lux-help-bento {
+    background: linear-gradient(145deg, #fdf7eb 0%, #f5e6cc 100%);
+    border: 1px solid #eedcb9;
+    border-radius: 22px;
+    padding: 1.35rem 1.4rem;
+    height: 100%;
+}
+
+/* =====================================================
+   FILTER PILLS & STATUS PILLS
+===================================================== */
+.filter-pill-btn {
+    border: 1px solid var(--border-light);
+    background: var(--surface);
+    color: var(--muted);
+    border-radius: var(--radius-pill);
+    padding: 0.42rem 1.05rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.filter-pill-btn:hover,
+.filter-pill-btn.is-active {
+    background: var(--espresso);
+    color: #fff;
+    border-color: var(--espresso);
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.36rem;
+    padding: 0.24rem 0.76rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.74rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.status-pill--tersedia,
+.status-pill--check-in {
+    background: var(--sage-soft);
+    color: var(--sage);
+}
+
+.status-pill--terisi,
+.status-pill--dibatalkan {
+    background: var(--clay-soft);
+    color: var(--clay);
+}
+
+.status-pill--maintenance,
+.status-pill--booking {
+    background: var(--amber-soft);
+    color: #9a6513;
+}
+
+.status-pill--check-out {
+    background: var(--surface-soft);
+    color: var(--muted);
+}
+
+/* =====================================================
+   AUTHENTICATION PAGE (Luxury Espresso + Silk Glass)
+===================================================== */
+.auth-resort-body {
+    min-height: 100vh;
+    background-color: var(--espresso);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.auth-resort-overlay {
+    min-height: 100vh;
+    background: linear-gradient(
+        115deg,
+        rgba(24, 18, 14, 0.84) 0%,
+        rgba(24, 18, 14, 0.62) 55%,
+        rgba(24, 18, 14, 0.82) 100%
+    );
+    backdrop-filter: blur(3px);
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-resort-card {
+    background: rgba(255, 253, 250, 0.96);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 28px;
+    padding: 2.25rem;
+    max-width: 455px;
+    width: 100%;
+    box-shadow: 0 28px 70px rgba(15, 11, 8, 0.42);
+}
+
+.role-switcher {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--surface-soft);
+    padding: 0.3rem;
+    border-radius: var(--radius-pill);
+    gap: 0.25rem;
+}
+
+.role-tab {
+    border: none;
+    background: transparent;
+    padding: 0.56rem 0.75rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    transition: all 0.2s ease;
+}
+
+.role-tab.is-active {
+    background: var(--espresso);
+    color: var(--gold-light);
+    box-shadow: 0 4px 14px rgba(31, 25, 21, 0.18);
+}
+
+.mode-link {
+    border: none;
+    background: none;
+    padding: 0.25rem 0;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--muted);
+    position: relative;
+}
+
+.mode-link.is-active {
+    color: var(--ink);
+}
+
+.mode-link.is-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -9px;
+    height: 2px;
+    background: var(--gold);
+    border-radius: 2px;
+}
+
+.demo-box {
+    background: var(--surface-soft);
+    border-radius: 18px;
+    padding: 0.85rem 1rem;
+}
+
+.demo-chip {
+    border: 1px solid var(--border-light);
+    background: var(--surface);
+    border-radius: var(--radius-pill);
+    padding: 0.3rem 0.8rem;
+    font-size: 0.78rem;
+    color: var(--ink);
+    transition: all 0.18s ease;
+}
+
+.demo-chip:hover {
+    border-color: var(--gold);
+    background: var(--surface-champagne);
+}
+
+/* =====================================================
+   ADMIN LUXURY FLOATING WORKSPACE
+===================================================== */
+.app-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background: var(--canvas);
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    background: linear-gradient(180deg, #1f1915 0%, #2a211b 100%);
+    color: #d6cec4;
+    flex-shrink: 0;
+    position: sticky;
+    top: 16px;
+    margin: 16px 0 16px 16px;
+    height: calc(100vh - 32px);
+    border-radius: 26px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    z-index: 1030;
+    box-shadow: 0 18px 42px rgba(31, 25, 21, 0.16);
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none;
+}
+
+.sidebar-brand {
+    padding: 1.45rem 1.25rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.sidebar-section {
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #9c9184;
+    padding: 1rem 1.35rem 0.3rem;
+    font-weight: 600;
+}
+
+.sidebar .nav-link {
+    color: #d6cec4;
+    padding: 0.56rem 1.05rem;
+    font-size: 0.86rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    border-radius: var(--radius-pill);
+    margin: 0.12rem 0.75rem;
+    transition: all 0.18s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+.sidebar .nav-link.active {
+    background: var(--gold-grad);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 6px 16px rgba(185, 134, 65, 0.3);
+}
+
+.sidebar-user-card {
+    margin: 0.85rem;
+    padding: 0.8rem 0.95rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+}
+
+.main-content {
+    flex-grow: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    margin: 16px 20px 0;
+    padding: 0.85rem 1.35rem;
+    position: sticky;
+    top: 16px;
+    z-index: 1020;
+}
+
+.card-modern,
+.card-organic-alt {
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-card);
+    box-shadow: 0 10px 30px rgba(35, 29, 24, 0.04);
+    background: var(--surface);
+}
+
+.kpi-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px rgba(35, 29, 24, 0.08);
+}
+
+.kpi-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    background: var(--surface-champagne);
+    color: var(--gold);
+}
+
+/* Soft Tables */
+.table {
+    font-size: 0.86rem;
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.68rem 0.6rem;
+}
+
+.table thead th {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    background-color: var(--surface-soft);
+    border-bottom: 1px solid var(--border-light);
+    padding-top: 0.72rem;
+    padding-bottom: 0.72rem;
+    white-space: nowrap;
+}
+
+.table thead th:first-child { border-top-left-radius: 12px; }
+.table thead th:last-child { border-top-right-radius: 12px; }
+.table tbody td {
+    vertical-align: middle;
+    border-color: #f3ede3;
+}
+
+/* Modals & 2-Step Payment Flow */
+.modal-content {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 26px;
+    box-shadow: 0 28px 65px rgba(24, 18, 14, 0.22);
+}
+
+.step-indicator {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.step-bar {
+    height: 4px;
+    background: var(--surface-soft);
+    border-radius: var(--radius-pill);
+    transition: background-color 0.25s ease;
+}
+
+.step-bar.is-active {
+    background: var(--gold);
+}
+
+.pay-method-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #faf8f4;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pay-method-option:hover {
+    border-color: var(--gold);
+    background: var(--surface);
+}
+
+.pay-method-option:has(input:checked) {
+    border-color: var(--gold);
+    background: var(--surface-champagne);
+}
+
+.pay-method-option input[type="radio"] {
+    margin-top: 3px;
+    accent-color: var(--gold);
+}
+
+.resort-footer {
+    background: var(--espresso);
+    color: #cbc3b8;
+    font-size: 0.82rem;
+    border-radius: 28px 28px 0 0;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar { display: none; }
+    .topbar { margin: 10px 12px 0; border-radius: 18px; }
+    .lux-booking-bar { border-radius: 22px; padding: 1rem; }
+    .lux-bar-field { border-right: none; border-bottom: 1px solid var(--border-light); padding: 0 0 0.5rem; }
+    .lux-bar-field:last-of-type { border-bottom: none; padding-bottom: 0; }
+}
+
+@media print {
+    .sidebar, .topbar, .lux-hero, .no-print { display: none !important; }
+    body { background: #fff !important; }
+    .card-modern { border: none; box-shadow: none; }
+}
